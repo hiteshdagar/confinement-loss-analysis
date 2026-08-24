@@ -1,0 +1,1 @@
+Explain effective refractive index, imaginary part of effective index, wavelength sweep, and confinement-loss calculation.
